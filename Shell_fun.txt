@@ -1,0 +1,2 @@
+Learning Shell is fun
+Shell pipes are powerful
